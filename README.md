@@ -2,7 +2,7 @@
 
 An explainer for understanding RAG.
 
-[[App]](https://prinwinter.github.io/rag-pipeline/)
+[[App]](https://prinwinter.github.io/rag/)
 
 ![RAG Pipeline](screenshot.png)
 
