@@ -1,6 +1,6 @@
-# RAG Pipeline
+# RAG
 
-A tool for understanding and exploring the RAG pipeline.
+An explainer for understanding RAG.
 
 [[App]](https://prinwinter.github.io/rag-pipeline/)
 
